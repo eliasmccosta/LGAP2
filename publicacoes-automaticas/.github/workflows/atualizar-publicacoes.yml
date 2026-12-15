@@ -1,0 +1,38 @@
+name: Atualizar publicações
+
+# Roda toda segunda-feira às 12:00 UTC (09:00 em Araguatins) e também
+# manualmente pela aba Actions do GitHub.
+on:
+  schedule:
+    - cron: "0 12 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Buscar artigos novos no ORCID
+        run: python3 scripts/atualizar_publicacoes.py
+
+      - name: Publicar publicações novas, se houver
+        run: |
+          if [ -z "$(git status --porcelain content/publication)" ]; then
+            echo "Nenhuma publicação nova. Nada para publicar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A content/publication
+          git commit -m "Atualiza publicações a partir do ORCID"
+          git push
