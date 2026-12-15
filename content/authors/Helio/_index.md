@@ -14,41 +14,45 @@ authors:
 superuser: false
 
 # Role/position
-role: Eng. Agrícola - Professor/Pesquisador
+role: Colaborador externo - Pós-doutorando na UFR
 
 # Organizations/Affiliations
 organizations:
-  - name: Instituto Federal do Tocantins
-    url: "https://www.ifto.edu.br/pedroafonso"
+  - name: Universidade Federal de Rondonópolis (UFR)
+    url: "https://ufr.edu.br"
 
 # Short bio (displayed in user profile at end of posts)
-bio: Pesquisador e Professor EBTT - IFTO Pedro Afonso. Tem experiência na área de engenharia agrícola com ênfase em água e solo, atuando nos seguintes temas - hidrologia, sensoriamento remoto, hidráulica e bacias hidrográficas.
+bio: Pós-doutorando no Programa de Pós-Graduação em Engenharia Agrícola da Universidade Federal de Rondonópolis (UFR). Doutor em Engenharia de Sistemas Agrícolas pela ESALQ/USP (2024). Possui experiência na área de Engenharia Agrícola, com ênfase em Engenharia de Água e Solo, atuando nos temas hidrologia, sensoriamento remoto aplicado aos recursos hídricos, solos, bacias hidrográficas e geoprocessamento.
 
 # Interests
 interests:
+  - Hidrologia
   - Sensoriamento Remoto
   - Bacias Hidrográficas
-  - Hidrologia
-  - Hidráulica
+  - Geoprocessamento
+  - Solos
 
 # Education
 education:
   courses:
+    - course: Pós-doutorado em Engenharia Agrícola
+      institution: Universidade Federal de Rondonópolis, UFR
+      year: 2026
     - course: Doutorado em Engenharia de Sistemas Agrícolas
-      institution: Universidade de São Paulo, USP
+      institution: Escola Superior de Agricultura Luiz de Queiroz, ESALQ/USP
       year: 2024
     - course: Mestrado em Engenharia Agrícola
       institution: Universidade Federal Rural de Pernambuco, UFRPE
       year: 2019
+    - course: Especialização em Ensino de Ciências da Natureza e Matemática
+      institution: Instituto Federal do Tocantins, IFTO
+      year: 2021
     - course: Graduação em Engenharia Agrícola
       institution: Universidade Estadual de Goiás, UEG
       year: 2016
 
 # Social/Academic Networking
 social:
-  - icon: envelope
-    icon_pack: fas
-    link: 'mailto:helio.araujo@ifto.edu.br'
   - icon: linkedin
     icon_pack: fab
     link: https://www.linkedin.com/in/helio-ara%C3%BAjo-b81756184/
@@ -59,12 +63,10 @@ social:
 # Highlight the author in author lists? (true/false)
 highlight_name: false
 
-# Email
-email: 'helio.araujo@ifto.edu.br'
-
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Líderes
+  - Parceiros
 
 ---
-Engenheiro Agrícola com experiência na área de água e solo, atuando nos seguintes temas: hidrologia, sensoriamento remoto, hidráulica, bacias hidrográficas.
+
+Pós-doutorando no Programa de Pós-Graduação em Engenharia Agrícola da Universidade Federal de Rondonópolis (UFR) e colaborador externo do Laboratório de GeoTecnologias e Agricultura Preditiva (LGAP). Doutor em Engenharia de Sistemas Agrícolas pela ESALQ/USP (2024), mestre em Engenharia Agrícola pela UFRPE (2019), especialista em Ensino de Ciências da Natureza e Matemática pelo IFTO (2021) e graduado em Engenharia Agrícola pela UEG (2016). Atuou como professor substituto no IFTO em 2024 e 2025. Possui experiência na área de Engenharia Agrícola, com ênfase em Engenharia de Água e Solo, desenvolvendo atividades de ensino, pesquisa e extensão nos temas hidrologia, sensoriamento remoto aplicado aos recursos hídricos, solos, bacias hidrográficas e geoprocessamento.
