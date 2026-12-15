@@ -39,6 +39,12 @@ social:
   - icon: envelope
     icon_pack: fas
     link: "mailto:luis.cruz3@estudante.ifto.edu.br"
+  - icon: cv
+    icon_pack: ai
+    link: "http://lattes.cnpq.br/3952336625822655"
+  - icon: orcid
+    icon_pack: ai
+    link: "https://orcid.org/0009-0002-2598-8126"
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false

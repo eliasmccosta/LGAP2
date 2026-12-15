@@ -53,6 +53,12 @@ education:
 
 # Social/Academic Networking
 social:
+  - icon: cv
+    icon_pack: ai
+    link: "https://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K4301388A8"
+  - icon: orcid
+    icon_pack: ai
+    link: "https://orcid.org/0000-0001-5762-519X"
   - icon: linkedin
     icon_pack: fab
     link: https://www.linkedin.com/in/helio-ara%C3%BAjo-b81756184/
