@@ -1,0 +1,139 @@
+# Traduções pt-BR da interface do site do LGAP.
+# O código de idioma continua "en" para não alterar as URLs existentes;
+# apenas os textos exibidos foram traduzidos para português.
+- id: 404_recommendations
+  translation: "Talvez você esteja procurando:"
+- id: abstract
+  translation: "Resumo"
+- id: authors
+  translation: "Autores"
+- id: book_appointment
+  translation: "Conheça o Campus Araguatins"
+- id: btn_cite
+  translation: "Citar"
+- id: btn_code
+  translation: "Código"
+- id: btn_copied
+  translation: "Copiado"
+- id: btn_copy
+  translation: "Copiar"
+- id: btn_dataset
+  translation: "Dados"
+- id: btn_download
+  translation: "Baixar"
+- id: btn_pdf
+  translation: "PDF"
+- id: btn_poster
+  translation: "Pôster"
+- id: btn_preprint
+  translation: "Preprint"
+- id: btn_project
+  translation: "Projeto"
+- id: btn_slides
+  translation: "Slides"
+- id: btn_source
+  translation: "Fonte"
+- id: btn_video
+  translation: "Vídeo"
+- id: close
+  translation: "Fechar"
+- id: contact_attachment
+  translation: "Anexo"
+- id: contact_email
+  translation: "E-mail"
+- id: contact_message
+  translation: "Mensagem"
+- id: contact_name
+  translation: "Nome"
+- id: contact_send
+  translation: "Enviar"
+- id: content_type
+  translation: "Tipo de conteúdo"
+- id: cookie_dismiss
+  translation: "Entendi"
+- id: cookie_learn
+  translation: "Saiba mais"
+- id: cookie_message
+  translation: "Este site usa cookies para melhorar sua experiência."
+- id: date
+  translation: "Data"
+- id: edit_page
+  translation: "Editar esta página"
+- id: education
+  translation: "Formação"
+- id: event
+  translation: "Evento"
+- id: feedback_widget_answer_negative
+  translation: "Não"
+- id: feedback_widget_answer_positive
+  translation: "Sim"
+- id: feedback_widget_question
+  translation: "Esta página foi útil?"
+- id: feedback_widget_title
+  translation: "Sua opinião"
+- id: figure
+  translation: "Figura"
+- id: home
+  translation: "Início"
+- id: interests
+  translation: "Interesses"
+- id: languages
+  translation: "Idiomas"
+- id: last_updated
+  translation: "Atualizado em"
+- id: location
+  translation: "Local"
+- id: minute_read
+  translation: "min de leitura"
+- id: on_this_page
+  translation: "Nesta página"
+- id: open_project_site
+  translation: "Abrir site do projeto"
+- id: page_not_found
+  translation: "Página não encontrada"
+- id: posts
+  translation: "Notícias"
+- id: present
+  translation: "Atual"
+- id: projects
+  translation: "Projetos"
+- id: publication
+  translation: "Publicação"
+- id: publication_type
+  translation: "Tipo de publicação"
+- id: publications
+  translation: "Publicações"
+- id: published_with
+  translation: "Publicado com {hugoblox}"
+- id: related
+  translation: "Relacionados"
+- id: search
+  translation: "Buscar"
+- id: search_common_queries
+  translation: "Buscas frequentes"
+- id: search_no_results
+  translation: "Nenhum resultado encontrado"
+- id: search_placeholder
+  translation: "Buscar..."
+- id: search_results
+  translation: "resultados"
+- id: see_certificate
+  translation: "Ver certificado"
+- id: slides
+  translation: "Slides"
+- id: table_of_contents
+  translation: "Sumário"
+- id: talks
+  translation: "Palestras"
+- id: theme_auto
+  translation: "Automático"
+- id: theme_dark
+  translation: "Escuro"
+- id: theme_light
+  translation: "Claro"
+- id: theme_selector
+  translation: "Tema"
+- id: toggle_navigation
+  translation: "Abrir menu"
+- id: user_profile_latest
+  translation: "Publicações recentes"
