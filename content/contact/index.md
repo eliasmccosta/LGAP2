@@ -27,8 +27,7 @@ sections:
       formspree:
         id: null
     office_hours:
-    - Segunda 08:00 até 17:00
-    - Sexta 08:00 até 17:00
+    - Segunda a sexta, das 08:00 às 17:00
     phone: 55 (63) 991013146
     text: >
       Para obter mais informações, oferecer sugestões ou explorar oportunidades de parceria, 

@@ -18,7 +18,7 @@ role: Eng. Agrônomo - Professor/Pesquisador
 
 # Organizations/Affiliations
 organizations:
-  - name: Instituto Federal do Tocantins
+  - name: Instituto Federal do Tocantins - Campus Araguatins
     url: "https://www.ifto.edu.br/araguatins"
 
 # Short bio (displayed in user profile at end of posts)
@@ -60,8 +60,11 @@ social:
   - icon: researchgate
     icon_pack: fab
     link: https://www.researchgate.net/profile/Elias_Costa6
+  - icon: cv
+    icon_pack: ai
+    link: http://lattes.cnpq.br/2831196588233643
   - icon: orcid
-    icon_pack: fab
+    icon_pack: ai
     link: https://orcid.org/0000-0003-3630-1174
   - icon: linkedin
     icon_pack: fab

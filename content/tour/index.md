@@ -17,7 +17,7 @@ sections:
         position: right
       content: >
         Dê uma olhada no que estamos trabalhando e veja os projetos que estamos envolvidos.
-      title: "\U0001F44B Bem vindo ao LGAP"
+      title: "\U0001F44B Bem-vindo ao LGAP"
     - align: left
       background:
         color: '#555'
@@ -27,7 +27,7 @@ sections:
             brightness: 0.7
         position: center
       content: >
-        A unidade do IFTO, situada em Araguatins, realiza pesquisas aplicadas para solucionar problemas enfrentados por empresas e produtores rurais do setor agroindustrial.
+        O LGAP está sediado no IFTO - Campus Araguatins, no Bico do Papagaio, e realiza pesquisas aplicadas para solucionar problemas enfrentados por empresas e produtores rurais do setor agroindustrial.
       title: IFTO - Campus Araguatins
     - align: right
       background:
@@ -43,7 +43,7 @@ sections:
         icon: graduation-cap
         icon_pack: fas
         text: Junte-se a nós
-        url: ./contact/
+        url: /contact/
       title: Laboratório de GeoTecnologias e Agricultura Preditiva
   design:
     interval: 2000
