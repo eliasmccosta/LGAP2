@@ -13,12 +13,18 @@ main:
   - name: Equipe
     url: people
     weight: 30
+  - name: Projetos
+    url: project
+    weight: 40
+  - name: Cursos
+    url: curso
+    weight: 50
   - name: Eventos
     url: event
-    weight: 40
+    weight: 60
   - name: Publicações
     url: publication
-    weight: 50
+    weight: 70
   - name: Contato
     url: contact
-    weight: 60
+    weight: 80
