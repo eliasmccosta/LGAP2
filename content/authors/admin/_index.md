@@ -15,8 +15,8 @@ role: Laboratório de GeoTecnologias e Agricultura Preditiva (LGAP)
 
 # Organizations/Affiliations
 organizations:
-  - name: Instituto Federal do Tocantins - Campus Pedro Afonso
-    url: "https://www.ifto.edu.br/pedroafonso"
+  - name: Instituto Federal do Tocantins - Campus Araguatins
+    url: "https://www.ifto.edu.br/araguatins"
 
 # Short bio (displayed in user profile at end of posts)
 bio: A missão do LGAP é promover a inovação tecnológica e a sustentabilidade na agricultura, utilizando geotecnologias, sensoriamento remoto, inteligência artificial e técnicas preditivas para otimizar a gestão e o manejo das atividades agrícolas e ambientais.

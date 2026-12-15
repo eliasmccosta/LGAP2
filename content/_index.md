@@ -14,7 +14,7 @@ sections:
       text: |
         <br>
         
-        O **Laboratório de GeoTecnologias e Agricultura Preditiva (LGAP)** é um centro de excelência dedicado ao desenvolvimento de pesquisas, projetos, produtos tecnológicos e aulas aplicadas nas áreas de solos e tecnologia. Composto por pesquisadores, docentes e discentes dos cursos de Técnico em Informática, Técnico em Agropecuária e Bacharelado em Agronomia do IFTO-Campus Pedro Afonso, o LGAP foca em soluções inovadoras para a agricultura.
+        O **Laboratório de GeoTecnologias e Agricultura Preditiva (LGAP)** é um centro de excelência dedicado ao desenvolvimento de pesquisas, projetos, produtos tecnológicos e aulas aplicadas nas áreas de solos e tecnologia. Composto por pesquisadores, docentes e discentes dos cursos de Técnico em Informática, Técnico em Agropecuária e Bacharelado em Agronomia do IFTO - Campus Araguatins, o LGAP foca em soluções inovadoras para a agricultura.
   
   - block: collection
     content:

@@ -19,7 +19,7 @@ role: Eng. Agrônomo - Professor/Pesquisador
 # Organizations/Affiliations
 organizations:
   - name: Instituto Federal do Tocantins
-    url: "https://www.ifto.edu.br/pedroafonso"
+    url: "https://www.ifto.edu.br/araguatins"
 
 # Short bio (displayed in user profile at end of posts)
 bio: Pesquisador em Agricultura Digital e Novas Tecnologias | Agronomia Ciência do Solo | Geotecnologia | Programação em R | GIS | Experimentação Agrícola. Tem experiência na área de Agronomia, com ênfase em Gênese, Morfologia, Classificação, Fertilidade e Manejo de Solos e Aptidão Agrícola das Terras. Atualmente se dedica a estudos com temas relacionados ao Mapeamento Digital de Solos, Levantamento e Classificação de Solos, Pedologia Quantitativa (Pedometria), Geotecnologias, Análise Ambiental, Agricultura Digital e de Precisão.
