@@ -28,7 +28,7 @@ sections:
         id: null
     office_hours:
     - Segunda a sexta, das 08:00 às 17:00
-    phone: 55 (63) 991013146
+    phone: 55 (63) 99101-3146
     text: >
       Para obter mais informações, oferecer sugestões ou explorar oportunidades de parceria, 
       por favor, não hesite em entrar em contato conosco.
