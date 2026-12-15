@@ -1,0 +1,38 @@
+name: Atualizar notícias
+
+# Roda todo dia às 12:00 UTC (09:00 em Araguatins) e também manualmente
+# pela aba Actions do GitHub.
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Buscar notícias do IFTO Campus Araguatins
+        run: python3 scripts/atualizar_noticias.py
+
+      - name: Publicar notícias novas, se houver
+        run: |
+          if [ -z "$(git status --porcelain content/post)" ]; then
+            echo "Nenhuma notícia nova. Nada para publicar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A content/post
+          git commit -m "Atualiza notícias do IFTO Campus Araguatins"
+          git push
