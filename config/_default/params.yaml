@@ -55,8 +55,8 @@ footer:
 # Localization
 
 locale:
-  date_format: 'Jan 2, 2006'
-  time_format: '3:04 PM'
+  date_format: '2 de Jan de 2006'
+  time_format: '15:04'
   address_format: pt-br
 
 # Site features
@@ -114,5 +114,5 @@ extensions:
 # Citation style
 
 publications:
-  date_format: January 2006
+  date_format: 'January de 2006'
   citation_style: apa
