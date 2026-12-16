@@ -17,9 +17,9 @@ marketing:
   seo:
     site_type: Organization
     local_business_type: ''
-    org_name: ''
-    description: 'A highly-customizable Hugo research group theme powered by Wowchemy website builder.'
-    twitter: 'GetResearchDev'
+    org_name: 'Laboratório de GeoTecnologias e Agricultura Preditiva - IFTO Campus Araguatins'
+    description: 'Laboratório de GeoTecnologias e Agricultura Preditiva do IFTO Campus Araguatins: mapeamento digital de solos, agricultura de precisão, sensoriamento remoto e ciência de dados aplicada ao campo.'
+    twitter: ''
   analytics:
     google_analytics: ''
     baidu_tongji: ''
@@ -72,9 +72,9 @@ features:
   privacy_pack:
     enable: false
   repository:
-    url: 'https://github.com/eliasmccosta/LGAP1.git'
+    url: 'https://github.com/eliasmccosta/LGAP2.git'
     content_dir: content
-    branch: main
+    branch: master
   avatar:
     gravatar: false
     shape: circle
