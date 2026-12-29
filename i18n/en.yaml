@@ -137,3 +137,13 @@
   translation: "Abrir menu"
 - id: user_profile_latest
   translation: "Publicações recentes"
+- id: additional_details
+  translation: "Detalhes adicionais"
+- id: events
+  translation: "Eventos"
+- id: see_all_posts
+  translation: "Ver todas as notícias"
+- id: when
+  translation: "Quando"
+- id: where
+  translation: "Onde"

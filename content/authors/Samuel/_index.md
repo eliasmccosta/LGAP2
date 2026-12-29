@@ -41,6 +41,6 @@ user_groups:
 
 Engenheiro Agrônomo pela Universidade Federal Rural do Rio de Janeiro (UFRRJ), mestre em Ciências (Agronomia - Ciência do Solo) pela UFRRJ e doutor em Agronomia - Solo e Água pela Universidade Federal de Goiás (UFG).
 
-Professor efetivo do Instituto Federal do Tocantins (IFTO), Campus Araguatins,. Ministra as disciplinas de Gênese, Morfologia e Classificação de Solos, Agricultura III, Biologia e Manejo de Plantas Daninhas, Química e Fertilidade do Solo, Agroecologia, Manejo e Conservação do Solo e Silvicultura.
+Professor efetivo do Instituto Federal do Tocantins (IFTO), Campus Araguatins. Ministra as disciplinas de Gênese, Morfologia e Classificação de Solos, Agricultura III, Biologia e Manejo de Plantas Daninhas, Química e Fertilidade do Solo, Agroecologia, Manejo e Conservação do Solo e Silvicultura.
 
 Atua em pesquisa com culturas de interesse para produção de biodiesel e adubação de espécies de interesse agronômico.
