@@ -36,7 +36,7 @@ social:
     link: "https://www.instagram.com/samuel_de_deus_silva"
 highlight_name: false
 user_groups:
-  - Parceiros
+  - Líderes
 ---
 
 Engenheiro Agrônomo pela Universidade Federal Rural do Rio de Janeiro (UFRRJ), mestre em Ciências (Agronomia - Ciência do Solo) pela UFRRJ e doutor em Agronomia - Solo e Água pela Universidade Federal de Goiás (UFG).
