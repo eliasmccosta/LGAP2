@@ -5,7 +5,7 @@ last_name: de Deus da Silva
 authors:
   - Samuel
 superuser: false
-role: Professor efetivo do IFTO Campus Araguatins
+role: Eng. Agrônomo - Professor/Pesquisador
 organizations:
   - name: Instituto Federal do Tocantins (IFTO) - Campus Araguatins
     url: "https://www.ifto.edu.br/araguatins"

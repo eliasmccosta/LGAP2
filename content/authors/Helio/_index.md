@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Colaborador externo - Pós-doutorando na UFR
+role: Eng. Agrícola - Professor/Pesquisador
 
 # Organizations/Affiliations
 organizations:
