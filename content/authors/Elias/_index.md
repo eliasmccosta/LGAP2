@@ -75,7 +75,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Líderes
+  - Líder
   
 ---
 Agrônomo, especialista em mapeamento digital de solos e agricultura de precisão. Tenho experiência com áreas relacionadas à Agronomia-Ciência do Solo, Ciência Ambiental, Geotecnologia, Modelagem Agrícola e Ambiental, Mapeamento Digital de Solos e Experimentação Agrícola com Grandes Culturas desenvolvendo pesquisa e tecnologia para as culturas de soja, milho, algodão e sorgo.
